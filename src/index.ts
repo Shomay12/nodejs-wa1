@@ -97,7 +97,9 @@ export function initServer(serverOptions: Partial<ServerOptions>): {
     };
     next();
   });
-
+app.get("/", (req, res) => {
+  res.send("Bot Running 🚀");
+});
   app.use(routes);
 
   createFolders();
